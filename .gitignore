@@ -1,0 +1,36 @@
+# Samples, binaries, and runtime artifacts are never published
+*.sample
+*.bin
+*.exe
+*.dll
+*.sys
+*.scr
+*.pyc
+*.pyo
+*.zip
+*.7z
+*.rar
+*.iso
+*.img
+
+# Raw captures, logs, configs, and text dumps
+*.log
+*.cfg
+*.dat
+*.dump
+*.dmp
+*.txt
+
+# Decompiler / disassembler output and scratch space
+decomp_out/
+decomp/
+disasm/
+scratch/
+out/
+tmp/
+__pycache__/
+
+# Local environment
+.env
+.venv/
+venv/
